@@ -1,7 +1,7 @@
 {
   "version": 2,
   "github": {
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "repositories": [
       {
         "pinned_as": "DejavuMoe/Pail",
@@ -12,7 +12,7 @@
         "homepage": "https://pail.download",
         "language": "Go",
         "language_color": "#00add8",
-        "stars": 151,
+        "stars": 152,
         "forks": 11,
         "archived": false,
         "template": false,
@@ -126,7 +126,7 @@
     ]
   },
   "blog": {
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "posts": [
       {
         "title": "AI 是如何操作电脑和浏览器的？",
