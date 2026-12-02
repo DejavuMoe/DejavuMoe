@@ -126,8 +126,14 @@
     ]
   },
   "blog": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "posts": [
+      {
+        "title": "Claude Code 轻量切号方案",
+        "url": "https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/",
+        "date": "2026-12-01",
+        "summary": "一个本地易用的 Claude 多账号切换方案，支持 Windows、macOS、Linux。"
+      },
       {
         "title": "AI 是如何操作电脑和浏览器的？",
         "url": "https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/",
@@ -169,12 +175,6 @@
         "url": "https://blog.dejavu.moe/posts/first-time-flying/",
         "date": "2026-08-24",
         "summary": "人生的第一次飞行，第一次出差，以及一些小插曲。"
-      },
-      {
-        "title": "Hugo 实现页面加密",
-        "url": "https://blog.dejavu.moe/posts/hugo-protected-leaf-bundle-encryption/",
-        "date": "2026-08-19",
-        "summary": "使用密码保护 Hugo 页面内容，在构建静态网站时对指定的 Leaf Bundle 进行加密，使正文、图片与附件一同密封，并在访问时直接在浏览器中通过密码解密。"
       }
     ]
   }
