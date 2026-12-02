@@ -1,7 +1,7 @@
 {
   "version": 2,
   "github": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "repositories": [
       {
         "pinned_as": "DejavuMoe/Pail",
@@ -12,8 +12,8 @@
         "homepage": "https://pail.download",
         "language": "Go",
         "language_color": "#00add8",
-        "stars": 153,
-        "forks": 11,
+        "stars": 154,
+        "forks": 12,
         "archived": false,
         "template": false,
         "parent": null
@@ -43,7 +43,7 @@
         "language": "TypeScript",
         "language_color": "#3178c6",
         "stars": 56,
-        "forks": 7,
+        "forks": 8,
         "archived": false,
         "template": false,
         "parent": null
@@ -72,7 +72,7 @@
         "homepage": "https://picforge.de",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "stars": 25,
+        "stars": 26,
         "forks": 3,
         "archived": false,
         "template": false,
@@ -129,7 +129,7 @@
     "updated": "2026-12-02",
     "posts": [
       {
-        "title": "Claude Code 轻量切号方案",
+        "title": "轻量 Claude Code 多账号切换方案",
         "url": "https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/",
         "date": "2026-12-01",
         "summary": "一个本地易用的 Claude 多账号切换方案，支持 Windows、macOS、Linux。"

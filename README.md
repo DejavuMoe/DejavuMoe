@@ -13,8 +13,8 @@
 
 <!-- PINS:START -->
 <p>
-<a href="https://github.com/DejavuMoe/Pail#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-light-mobile.svg"><img src="assets/generated/pin-pail-light.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (153 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/Pail#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-dark-mobile.svg"><img src="assets/generated/pin-pail-dark.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (153 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/Pail#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-light-mobile.svg"><img src="assets/generated/pin-pail-light.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (154 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/Pail#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-dark-mobile.svg"><img src="assets/generated/pin-pail-dark.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (154 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/Smoji#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-smoji-light-mobile.svg"><img src="assets/generated/pin-smoji-light.svg" width="49%" alt="DejavuMoe/Smoji — An image-emoji workspace for Mastodon, Pleroma and Misskey, with a picker for the open web. (126 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/Smoji#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-smoji-dark-mobile.svg"><img src="assets/generated/pin-smoji-dark.svg" width="49%" alt="DejavuMoe/Smoji — An image-emoji workspace for Mastodon, Pleroma and Misskey, with a picker for the open web. (126 stars)"></picture></a>
 </p>
@@ -27,8 +27,8 @@
 </p>
 
 <p>
-<a href="https://github.com/DejavuMoe/PicForge#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-picforge-light-mobile.svg"><img src="assets/generated/pin-picforge-light.svg" width="49%" alt="DejavuMoe/PicForge — Compress, resize and split motion photos in your browser with WebAssembly codecs. Nothing is uploaded. (25 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/PicForge#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-picforge-dark-mobile.svg"><img src="assets/generated/pin-picforge-dark.svg" width="49%" alt="DejavuMoe/PicForge — Compress, resize and split motion photos in your browser with WebAssembly codecs. Nothing is uploaded. (25 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/PicForge#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-picforge-light-mobile.svg"><img src="assets/generated/pin-picforge-light.svg" width="49%" alt="DejavuMoe/PicForge — Compress, resize and split motion photos in your browser with WebAssembly codecs. Nothing is uploaded. (26 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/PicForge#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-picforge-dark-mobile.svg"><img src="assets/generated/pin-picforge-dark.svg" width="49%" alt="DejavuMoe/PicForge — Compress, resize and split motion photos in your browser with WebAssembly codecs. Nothing is uploaded. (26 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/sani#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-sani-light-mobile.svg"><img src="assets/generated/pin-sani-light.svg" width="49%" alt="DejavuMoe/sani — A small, fast link shortener you host yourself: one binary, one SQLite file. (14 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/sani#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-sani-dark-mobile.svg"><img src="assets/generated/pin-sani-dark.svg" width="49%" alt="DejavuMoe/sani — A small, fast link shortener you host yourself: one binary, one SQLite file. (14 stars)"></picture></a>
 </p>
@@ -46,7 +46,7 @@
 Notes on self-hosting, things I learn, and life in between. [All writing ↗](https://blog.dejavu.moe)
 
 <!-- BLOG-POST-LIST:START -->
-- `2026.12.01` &nbsp; **[Claude Code 轻量切号方案](<https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/>)**<br><sub>一个本地易用的 Claude 多账号切换方案，支持 Windows、macOS、Linux。</sub>
+- `2026.12.01` &nbsp; **[轻量 Claude Code 多账号切换方案](<https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/>)**<br><sub>一个本地易用的 Claude 多账号切换方案，支持 Windows、macOS、Linux。</sub>
 - `2026.11.28` &nbsp; **[AI 是如何操作电脑和浏览器的？](<https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/>)**<br><sub>浅析 Computer Use 与 Browser Use 的实现原理，以及 AI Agent 搭配 CUA Driver \+ ego lite 的实践。</sub>
 - `2026.11.24` &nbsp; **[开源我的博客主题](<https://blog.dejavu.moe/posts/open-sourced-my-blog-theme/>)**<br><sub>开源本站使用的 Icy 主题，一款快速、安静、优雅的 Hugo 博客主题。</sub>
 - `2026.10.08` &nbsp; **[寒露与幻梦](<https://blog.dejavu.moe/posts/cold-dew/>)**<br><sub>我的青春症候群结束了。</sub>
