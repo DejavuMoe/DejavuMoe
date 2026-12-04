@@ -1,7 +1,7 @@
 {
   "version": 2,
   "github": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-04",
     "repositories": [
       {
         "pinned_as": "DejavuMoe/Pail",
@@ -126,7 +126,7 @@
     ]
   },
   "blog": {
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "posts": [
       {
         "title": "轻量 Claude Code 多账号切换方案",
