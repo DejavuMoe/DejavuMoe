@@ -1,7 +1,7 @@
 {
   "version": 2,
   "github": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "repositories": [
       {
         "pinned_as": "DejavuMoe/Pail",
@@ -12,7 +12,7 @@
         "homepage": "https://pail.download",
         "language": "Go",
         "language_color": "#00add8",
-        "stars": 154,
+        "stars": 156,
         "forks": 12,
         "archived": false,
         "template": false,
@@ -98,11 +98,11 @@
         "owner": "DejavuMoe",
         "name": "romi",
         "url": "https://github.com/DejavuMoe/romi",
-        "description": "🚧WIP",
-        "homepage": "",
+        "description": "Self-hosted monitoring for Linux hosts: a single Rust Hub with embedded DuckDB, lightweight agents, a public status page, TCP checks and Telegram/webhook alerts.",
+        "homepage": "https://vps.gift",
         "language": "Rust",
         "language_color": "#dea584",
-        "stars": 0,
+        "stars": 4,
         "forks": 0,
         "archived": false,
         "template": false,
@@ -126,7 +126,7 @@
     ]
   },
   "blog": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "posts": [
       {
         "title": "轻量 Claude Code 多账号切换方案",
