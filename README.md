@@ -13,8 +13,8 @@
 
 <!-- PINS:START -->
 <p>
-<a href="https://github.com/DejavuMoe/Pail#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-light-mobile.svg"><img src="assets/generated/pin-pail-light.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (156 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/Pail#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-dark-mobile.svg"><img src="assets/generated/pin-pail-dark.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (156 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/Pail#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-light-mobile.svg"><img src="assets/generated/pin-pail-light.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (157 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/Pail#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-dark-mobile.svg"><img src="assets/generated/pin-pail-dark.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (157 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/Smoji#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-smoji-light-mobile.svg"><img src="assets/generated/pin-smoji-light.svg" width="49%" alt="DejavuMoe/Smoji — An image-emoji workspace for Mastodon, Pleroma and Misskey, with a picker for the open web. (126 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/Smoji#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-smoji-dark-mobile.svg"><img src="assets/generated/pin-smoji-dark.svg" width="49%" alt="DejavuMoe/Smoji — An image-emoji workspace for Mastodon, Pleroma and Misskey, with a picker for the open web. (126 stars)"></picture></a>
 </p>
@@ -34,8 +34,8 @@
 </p>
 
 <p>
-<a href="https://github.com/DejavuMoe/romi#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-romi-light-mobile.svg"><img src="assets/generated/pin-romi-light.svg" width="49%" alt="DejavuMoe/romi — Self-hosted Linux monitoring, with status pages and alerts. (4 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/romi#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-romi-dark-mobile.svg"><img src="assets/generated/pin-romi-dark.svg" width="49%" alt="DejavuMoe/romi — Self-hosted Linux monitoring, with status pages and alerts. (4 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/romi#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-romi-light-mobile.svg"><img src="assets/generated/pin-romi-light.svg" width="49%" alt="DejavuMoe/romi — Self-hosted Linux monitoring, with status pages and alerts. (5 stars)"></picture></a>
+<a href="https://github.com/DejavuMoe/romi#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-romi-dark-mobile.svg"><img src="assets/generated/pin-romi-dark.svg" width="49%" alt="DejavuMoe/romi — Self-hosted Linux monitoring, with status pages and alerts. (5 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/webfont-slice#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-webfont-slice-light-mobile.svg"><img src="assets/generated/pin-webfont-slice-light.svg" width="49%" alt="DejavuMoe/webfont-slice — Slice CJK web fonts into on-demand WOFF2 shards, right in your browser. (3 stars)"></picture></a>
 <a href="https://github.com/DejavuMoe/webfont-slice#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-webfont-slice-dark-mobile.svg"><img src="assets/generated/pin-webfont-slice-dark.svg" width="49%" alt="DejavuMoe/webfont-slice — Slice CJK web fonts into on-demand WOFF2 shards, right in your browser. (3 stars)"></picture></a>
 </p>
