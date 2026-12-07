@@ -1,7 +1,7 @@
 {
   "version": 2,
   "github": {
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "repositories": [
       {
         "pinned_as": "DejavuMoe/Pail",
@@ -42,8 +42,8 @@
         "homepage": "https://tts-api.via.moe",
         "language": "TypeScript",
         "language_color": "#3178c6",
-        "stars": 56,
-        "forks": 8,
+        "stars": 57,
+        "forks": 9,
         "archived": false,
         "template": false,
         "parent": null
