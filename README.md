@@ -2,44 +2,11 @@
 <p align="center">A curious explorer who builds small, self-hosted tools.</p>
 
 <p align="center">
-  <a href="https://dejavu.moe"><b>Personal website</b></a> &nbsp;·&nbsp;
+  <a href="https://dejavu.moe"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://blog.dejavu.moe"><b>Blog</b></a> &nbsp;·&nbsp;
   <a href="https://x.com/MoeDejavu"><b>X</b></a> &nbsp;·&nbsp;
-  <a href="https://pgp.dejavu.moe"><b>PGP</b></a> &nbsp;·&nbsp;
-  <a href="https://blog.dejavu.moe/index.xml"><b>RSS</b></a>
+  <a href="https://pgp.dejavu.moe"><b>PGP</b></a>
 </p>
-
-## 📌 &nbsp;Projects
-
-<!-- PINS:START -->
-<p>
-<a href="https://github.com/DejavuMoe/Pail#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-light-mobile.svg"><img src="assets/generated/pin-pail-light.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (157 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/Pail#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-pail-dark-mobile.svg"><img src="assets/generated/pin-pail-dark.svg" width="49%" alt="DejavuMoe/Pail — A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI. (157 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/Smoji#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-smoji-light-mobile.svg"><img src="assets/generated/pin-smoji-light.svg" width="49%" alt="DejavuMoe/Smoji — An image-emoji workspace for Mastodon, Pleroma and Misskey, with a picker for the open web. (126 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/Smoji#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-smoji-dark-mobile.svg"><img src="assets/generated/pin-smoji-dark.svg" width="49%" alt="DejavuMoe/Smoji — An image-emoji workspace for Mastodon, Pleroma and Misskey, with a picker for the open web. (126 stars)"></picture></a>
-</p>
-
-<p>
-<a href="https://github.com/DejavuMoe/edgeTTS#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-edgetts-light-mobile.svg"><img src="assets/generated/pin-edgetts-light.svg" width="49%" alt="DejavuMoe/edgeTTS — A self-hosted speech API and browser workbench for Microsoft Edge speech synthesis. (57 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/edgeTTS#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-edgetts-dark-mobile.svg"><img src="assets/generated/pin-edgetts-dark.svg" width="49%" alt="DejavuMoe/edgeTTS — A self-hosted speech API and browser workbench for Microsoft Edge speech synthesis. (57 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/Ecoku#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-ecoku-light-mobile.svg"><img src="assets/generated/pin-ecoku-light.svg" width="49%" alt="DejavuMoe/Ecoku — Self-hosted, multi-site comments focused on text. Made for static blogs and personal sites. (31 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/Ecoku#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-ecoku-dark-mobile.svg"><img src="assets/generated/pin-ecoku-dark.svg" width="49%" alt="DejavuMoe/Ecoku — Self-hosted, multi-site comments focused on text. Made for static blogs and personal sites. (31 stars)"></picture></a>
-</p>
-
-<p>
-<a href="https://github.com/DejavuMoe/PicForge#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-picforge-light-mobile.svg"><img src="assets/generated/pin-picforge-light.svg" width="49%" alt="DejavuMoe/PicForge — Compress, resize and split motion photos in your browser with WebAssembly codecs. Nothing is uploaded. (26 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/PicForge#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-picforge-dark-mobile.svg"><img src="assets/generated/pin-picforge-dark.svg" width="49%" alt="DejavuMoe/PicForge — Compress, resize and split motion photos in your browser with WebAssembly codecs. Nothing is uploaded. (26 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/sani#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-sani-light-mobile.svg"><img src="assets/generated/pin-sani-light.svg" width="49%" alt="DejavuMoe/sani — A small, fast link shortener you host yourself: one binary, one SQLite file. (14 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/sani#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-sani-dark-mobile.svg"><img src="assets/generated/pin-sani-dark.svg" width="49%" alt="DejavuMoe/sani — A small, fast link shortener you host yourself: one binary, one SQLite file. (14 stars)"></picture></a>
-</p>
-
-<p>
-<a href="https://github.com/DejavuMoe/romi#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-romi-light-mobile.svg"><img src="assets/generated/pin-romi-light.svg" width="49%" alt="DejavuMoe/romi — Self-hosted Linux monitoring, with status pages and alerts. (5 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/romi#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-romi-dark-mobile.svg"><img src="assets/generated/pin-romi-dark.svg" width="49%" alt="DejavuMoe/romi — Self-hosted Linux monitoring, with status pages and alerts. (5 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/webfont-slice#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-webfont-slice-light-mobile.svg"><img src="assets/generated/pin-webfont-slice-light.svg" width="49%" alt="DejavuMoe/webfont-slice — Slice CJK web fonts into on-demand WOFF2 shards, right in your browser. (3 stars)"></picture></a>
-<a href="https://github.com/DejavuMoe/webfont-slice#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="assets/generated/pin-webfont-slice-dark-mobile.svg"><img src="assets/generated/pin-webfont-slice-dark.svg" width="49%" alt="DejavuMoe/webfont-slice — Slice CJK web fonts into on-demand WOFF2 shards, right in your browser. (3 stars)"></picture></a>
-</p>
-<!-- PINS:END -->
 
 ## 📰 &nbsp;Writing
 
@@ -63,7 +30,3 @@ My **PGP Key**: [`ed25519/DF96 8883 EA3B DBCC 9326 D260 1A66 6666 6666 6666`](ht
 - `ed25519/0x8422222222222222` `(signing subkey)`
 - `cv25519/0x4444444444444444` `(encryption subkey)`
 - `ed25519/0x3C1CCCCCCCCCCCCC` `(authentication subkey)`
-
-<br>
-
-<p align="center"><sub>Cards and posts are refreshed by <a href=".github/workflows/profile.yml">GitHub Actions</a> · <a href="docs/profile.md">how it works</a></sub></p>

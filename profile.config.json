@@ -1,16 +1,5 @@
 {
-  "owner": "DejavuMoe",
   "blog_url": "https://blog.dejavu.moe",
   "feed_url": "https://blog.dejavu.moe/index.xml",
-  "post_count": 8,
-  "pins": [
-    { "repo": "Pail", "description": "A desktop manager for S3-compatible object storage — Amazon S3, MinIO, Cloudflare R2 and more — plus a CLI." },
-    { "repo": "Smoji", "description": "An image-emoji workspace for Mastodon, Pleroma and Misskey, with a picker for the open web." },
-    { "repo": "edgeTTS", "description": "A self-hosted speech API and browser workbench for Microsoft Edge speech synthesis." },
-    { "repo": "Ecoku", "description": "Self-hosted, multi-site comments focused on text. Made for static blogs and personal sites." },
-    { "repo": "PicForge", "description": "Compress, resize and split motion photos in your browser with WebAssembly codecs. Nothing is uploaded." },
-    { "repo": "sani", "description": "A small, fast link shortener you host yourself: one binary, one SQLite file." },
-    { "repo": "romi", "description": "Self-hosted Linux monitoring, with status pages and alerts." },
-    { "repo": "webfont-slice", "description": "Slice CJK web fonts into on-demand WOFF2 shards, right in your browser." }
-  ]
+  "post_count": 8
 }
